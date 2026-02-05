@@ -6,7 +6,7 @@ const contenedorCarrito = document.querySelector("#carrito");
 
 
 
-fetch("assets/data/muffins.json")
+fetch("./assets/data/muffins.json")
   .then(response => response.json())
   .then(data => {
     renderizarMuffins(data);
@@ -97,4 +97,5 @@ const botonVaciar = document.getElementById("vaciar-carrito");
 botonVaciar.addEventListener("click", () => {
   carrito = [];
   mostrarCarrito();
+
 });
